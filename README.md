@@ -57,6 +57,7 @@
 | [0162-find-peak-element](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0162-find-peak-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0540-single-element-in-a-sorted-array) |
+| [0973-k-closest-points-to-origin](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0973-k-closest-points-to-origin) |
 ## Binary Search
 |  |
 | ------- |
@@ -71,6 +72,7 @@
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0215-kth-largest-element-in-an-array](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0973-k-closest-points-to-origin) |
 ## Tree
 |  |
 | ------- |
@@ -83,12 +85,27 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0973-k-closest-points-to-origin) |
+## Math
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0973-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/yuvanshsharma329/DSA_TOP_QUESTIONS/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
