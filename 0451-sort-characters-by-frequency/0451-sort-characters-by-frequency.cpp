@@ -1,23 +1,30 @@
 class Solution {
 public:
+    static bool cmp(pair<int,char>x, pair<int,char>y){
+        return x.first>y.first;
+    }
     string frequencySort(string s) {
-        unordered_map<char, int> freq;
-        for (char c : s) {
-            freq[c]++;
+        unordered_map<char,int>m;
+        for(int i=0; i<s.size(); i++)
+        {
+            char c=s[i];
+            m[c]=m[c]+1;
         }
-        
-        vector<pair<int, char>> v;
-        for (auto it : freq) {
-            v.push_back({it.second, it.first});
+        vector<pair<int,char>>vp;
+        for(auto i:m)
+        {
+            vp.push_back({i.second, i.first});
         }
-        
-        sort(v.rbegin(), v.rend());
-        
-        string result = "";
-        for (auto it : v) {
-            result += string(it.first, it.second);
+        sort(vp.begin(),vp.end(), cmp);
+        string ans;
+        for(int i=0; i<vp.size(); i++){
+            pair<int,char>p;
+            p=vp[i];
+            int f=p.first;
+            char c=p.second;
+            for(int j=1; j<=f; j++)
+                ans.push_back(c);
         }
-        
-        return result;
+        return ans;
     }
 };
