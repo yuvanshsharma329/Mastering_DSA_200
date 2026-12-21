@@ -10,21 +10,25 @@ public:
             char c=s[i];
             m[c]=m[c]+1;
         }
-        vector<pair<int,char>>vp;
+        priority_queue<pair<int,char>>pq;
         for(auto i:m)
         {
-            vp.push_back({i.second, i.first});
+            pq.push({i.second,i.first});
         }
-        sort(vp.begin(),vp.end(), cmp);
         string ans;
-        for(int i=0; i<vp.size(); i++){
+        while(!pq.empty())
+        {
             pair<int,char>p;
-            p=vp[i];
-            int f=p.first;
+            p=pq.top();
+            pq.pop();
             char c=p.second;
+            int f=p.first;
             for(int j=1; j<=f; j++)
+            {
                 ans.push_back(c);
-        }
+
+            }
+        }    
         return ans;
     }
 };
